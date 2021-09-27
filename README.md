@@ -1,2 +1,8 @@
 # CS456_project_2
-implementation of closest pairs 
+Implementation of closest pairs algorithm. 
+
+Use Makefile to compile,run and clean created files.
+
+$ make        // compile
+$ make run    // to compile and run
+$ make clean  // remove executable

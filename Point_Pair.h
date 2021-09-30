@@ -13,23 +13,28 @@
 
 #include <string>
 #include <iostream>
+#include <math.h>
 
 #include "Point.h"
 
 class Point_Pair
 {
 private:
-  point a;
-  point b;
-  unsigned long int sqr_distance;
-
+  Point a;
+  Point b;
+  long double distance;
+  
 public:
   Point_Pair();
-  Point_Pair(point, point);
+  Point_Pair(Point, Point);
   ~Point_Pair();
+
+  unsigned long int get_distance() const;
 
   std::string to_string();
 
+
+  // overload operators compare by distance between points
   bool operator>(const Point_Pair& b);
   bool operator<(const Point_Pair& b);
 };
